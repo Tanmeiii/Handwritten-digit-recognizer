@@ -1,0 +1,8 @@
+Flask
+torch
+torchvision
+numpy
+Pillow
+matplotlib
+numpy
+opencv-python-headless
